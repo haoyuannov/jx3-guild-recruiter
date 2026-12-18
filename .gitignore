@@ -1,0 +1,24 @@
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本地虚拟环境与内置运行时
+.venv/
+venv/
+runtime/
+
+# 打包产物
+build/
+build_new/
+dist/
+dist_new/
+*.spec
+
+# 运行数据（坐标、日志、邀请计数、诊断截图等）
+data/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

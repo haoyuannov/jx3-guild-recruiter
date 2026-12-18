@@ -1,0 +1,5 @@
+# 运行依赖：一键运行脚本会自动安装到项目内 .venv
+PySide6-Essentials>=6.6
+Pillow>=10.0
+numpy>=1.24
+rapidocr_onnxruntime>=1.2.3,<1.3
